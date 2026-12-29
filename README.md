@@ -2,6 +2,8 @@
 
 Website for KRIUS Collection 01: semi-classic Italian luxury and dark architectural minimalism.
 
+<img src="images/1.jpg" alt="Collection 01" width="100%">
+
 ## Highlights
 
 - Interactive 3D studio inspection of the garments
